@@ -157,7 +157,7 @@ Specification
 
 We are looking for community feedback and support to create a specification for the Linked Data platform architecture explained above. W3C [Declarative Linked Data Apps](http://www.w3.org/community/declarative-apps/) Community Group was created with the purpose of discussing and developing ideas outlined here. Please join!
 
-The goal is to submit the specification to the W3C and reach some kind of official status. The first draft of the specification can be found under [Linked Data Processor specification](Linked-Data-Processor-specification).
+The goal is to submit the specification to the W3C and reach some kind of official status. The draft of the specification can be found under [Linked Data Templates](https://atomgraph.github.io/Linked-Data-Templates/).
 
 AtomGraph
 --------
